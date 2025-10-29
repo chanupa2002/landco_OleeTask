@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+faiss-cpu
+google-genai
+numpy
+pydantic
+python-dotenv
+scikit-learn
+joblib

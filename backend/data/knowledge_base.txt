@@ -1,0 +1,16 @@
+LandSale Co. Pricing Categories:
+- Urban Zone: higher value properties.
+- Suburban Zone: mid-range.
+- Rural Zone: low-range but spacious.
+
+Loan Programs:
+- Bank A: 10-year plan, 14% interest.
+- Bank B: 15-year plan, 12% interest.
+
+Legal Process:
+- Title Search: Rs 10,000
+- Stamp Duty: 4% of base
+- Legal Fee: Rs 35,000
+
+Conversion:
+1 perch = 25.2929 m²
